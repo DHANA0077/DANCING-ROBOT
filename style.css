@@ -1,0 +1,248 @@
+body{
+    background-color: black;
+    color: white;
+    margin-top: 150px;
+}
+.main{
+    height: 500px;
+    width: 300px;
+    border: 1px solid red;
+    margin: auto;
+}
+.face{
+    height: 90px;
+    width: 120px;
+    background-color: green;
+    margin-top: 60px;
+    margin-left: 90px;
+    border-top-left-radius: 60%;
+    border-top-right-radius: 60%;
+}
+.main:hover .face{
+    animation: face 1s infinite ease-in-out;}
+@keyframes face{
+    0%{transform-origin:  top center;
+        transform:rotate(-1deg);}
+    25%{transform-origin: top center;
+        transform:rotate(1deg);}
+    50%{transform-origin: top center;
+        transform:rotate(-1deg);}
+    75%{transform-origin: top center;
+        transform:rotate(1deg);}
+    100%{transform-origin: top center;
+        transform:rotate(-1deg);}
+}
+.eye{
+    height: 300px;
+    width: 60px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 25px;
+}
+.leye,.reye{
+    height: 23px;
+    width: 15px;
+    background-color: whitesmoke;
+    margin-top: 45px;
+    margin-left: 10px;
+    border-radius: 50%;
+}
+.main:hover .leye{
+    animation: leye 1s infinite ease-in-out;}
+@keyframes leye{
+   0%,50%,100%{
+   background-color: red;
+   }
+    25%,75%{
+    background-color: white;
+    }
+ }
+ .main:hover .reye{
+    animation: reye 1s infinite ease-in-out;}
+@keyframes reye{
+   0%,50%,100%{
+   background-color: red;
+   }
+    25%,75%{
+    background-color: white;
+    }
+ }
+.center{
+    height: 150px;
+    width: 120px;
+    background-color: green;
+    margin-top: 10px;
+    margin-left: 90px;
+    border-bottom-left-radius: 25%;
+    border-bottom-right-radius: 25%;
+}
+.main:hover .center{
+    animation: center 1s infinite ease-in-out;}
+@keyframes center{
+    0%{transform-origin:  top center;
+        transform:rotate(-1deg);}
+    25%{transform-origin: top center;
+        transform:rotate(1deg);}
+    50%{transform-origin: top center;
+        transform:rotate(-1deg);}
+    75%{transform-origin: top center;
+        transform:rotate(1deg);}
+    100%{transform-origin: top center;
+        transform:rotate(-1deg);}
+}
+.hand{
+    height: 300px;
+    width: 170px;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 65px;
+    margin-top: -140px;
+}
+.lhand,.rhand{
+    height: 100px;
+    width: 20px;
+    background-color: green;
+    border-radius: 50px;    
+}
+
+.main:hover .lhand{
+    animation: lhand 1s infinite ease-in-out;}
+@keyframes lhand{
+    0%{transform-origin:  top center;
+        transform:rotate(-5deg);}
+    25%{transform-origin: top center;
+        transform:rotate(5deg);}
+    50%{transform-origin: top center;
+        transform:rotate(-5deg);}
+    75%{transform-origin: top center;
+        transform:rotate(5deg);}
+    100%{transform-origin: top center;
+        transform:rotate(-5deg);}
+}
+
+
+.main:hover .rhand{
+    animation: rhand 1s infinite ease-in-out;
+}
+@keyframes rhand{
+    0%{transform-origin: top center;
+        transform:rotate(5deg);}
+    25%{transform-origin: top center;
+        transform:rotate(-5deg);}
+    50%{transform-origin: top center;
+        transform:rotate(5deg);}
+        75%{transform-origin: top center;
+        transform:rotate(-5deg);}
+    100%{transform-origin: top center;
+        transform:rotate(5deg);}
+}
+.leg{
+    height: 400px;
+    width: 150px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: -155px;
+    margin-left: 75px;
+}
+.lleg,.rleg{
+    height: 80px;
+    width: 23px;
+    background-color: green;
+    border-radius: 50px;
+    
+}
+.main:hover .lleg{
+    animation: lhand 1s infinite ease-in-out;}
+@keyframes lleg{
+    0%{transform-origin:  top center;
+        transform:rotate(5deg);}
+    25%{transform-origin: top center;
+        transform:rotate(-5deg);}
+    50%{transform-origin: top center;
+        transform:rotate(5deg);}
+    75%{transform-origin: top center;
+        transform:rotate(-5deg);}
+    100%{transform-origin: top center;
+        transform:rotate(5deg);}
+}
+
+
+.main:hover .rleg{
+    animation: rhand 1s infinite ease-in-out;
+}
+@keyframes rleg{
+    0%{transform-origin: top center;
+        transform:rotate(-5deg);}
+    25%{transform-origin: top center;
+        transform:rotate(5deg);}
+    50%{transform-origin: top center;
+        transform:rotate(-5deg);}
+        75%{transform-origin: top center;
+        transform:rotate(5deg);}
+    100%{transform-origin: top center;
+        transform:rotate(5deg);}
+}
+
+
+.tail{
+    height: 400px;
+    width: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: -40px;
+    margin-top: 9px;
+}
+.ltail,.rtail{
+    height: 30px;
+    width: 10px;
+    background-color: green;
+    margin-top: -335px;
+    margin-left: -100px;
+    border-radius: 50px;
+    
+}
+
+.main:hover .face{
+    animation: face 1s infinite ease-in-out;
+}
+@keyframes face {
+    0%{transform: translateX(2px);}
+    25%{transform: translateX(-2px);}
+    50%{transform: translateX(2px);}
+    75%{transform: translateX(-2px);}
+    100%{transform: translateX(2px);}
+}
+
+.main:hover .ltail{
+    animation: ltail 1s infinite ease-in-out;
+}
+@keyframes ltail{
+    0%{transform-origin: bottom center;
+        transform:rotate(-25deg);}
+    25%{transform-origin: bottom center;
+        transform:rotate(25deg);}
+    50%{transform-origin: bottom center;
+        transform:rotate(-25deg);}
+    75%{transform-origin: bottom center;
+        transform:rotate(25deg);}
+    100%{transform-origin: bottom center;
+        transform:rotate(-25deg);}
+}
+
+
+.main:hover .rtail{
+    animation: rtail 1s infinite ease-in-out;
+}
+@keyframes rtail{
+    0%{transform-origin: bottom center;
+        transform:rotate(25deg);}
+    25%{transform-origin: bottom center;
+        transform:rotate(-25deg);}
+    50%{transform-origin: bottom center;
+        transform:rotate(25deg);}
+        75%{transform-origin: bottom center;
+        transform:rotate(-25deg);}
+    100%{transform-origin: bottom center;
+        transform:rotate(25deg);}
+}
+
